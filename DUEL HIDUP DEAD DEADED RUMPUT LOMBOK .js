@@ -6,15 +6,15 @@ VS
 VS 
 8 btc AGUS GETUK
 
-7 btc eko gewek
+7 btc eko gewek jual tanah 
 VS
 ROIS MADIUN
 
-5 btc kambali
+5 btc kambali jual tanah 
 VS
 bang bango
 
-8 btc muhammad Abdul abis
+8 btc muhammad Abdul abis jual tanah 
 VS
 1 btc kantong
 
@@ -22,7 +22,7 @@ VS
 VS
 WAWI BPAKNYA NOVI ARI WIBOWO
 
-10 BTC SUMANTO JAMPANG
+10 BTC SUMANTO JAMPANG jual tanah 
 VS
 SUMANTO TUKANG LEMARI
 
@@ -30,11 +30,11 @@ SUMANTO TUKANG LEMARI
 VS
 SUPRIYADI
 
-1,5 BTC ALI SULAIMAN
+1,5 BTC ALI SULAIMAN jual tanah 
 VS
-1,5 BTC AGUS #YADI
+1,5 BTC AGUS #YADI jual tanah 
 
-3 btc yusub RULIANA 
+3 btc yusub RULIANA ready
 VS
 karnadi bojone mbk seh
 
