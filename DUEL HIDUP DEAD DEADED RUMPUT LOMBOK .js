@@ -14,7 +14,7 @@ ROIS MADIUN
 VS
 bang bango
 
-8 btc muhammad Abdul abis jual tanah 
+8 btc muhammad Abdul azis jual tanah 
 VS
 1 btc kantong
 
