@@ -19,21 +19,23 @@ VOTE #NO SEND #REPORT
 
 ###############
 WAIT = IJAB KOBUL = WAIT BUY suara = delegasi = #28 sunat gratis ketua ais = bagian IJAB KOBUL #Z
-NEWS ISTRI = sangbejo19.eth = perpanjangan domain 
+NEWS BOJO = sangbejo19.eth = perpanjangan domain 
 9,106,673 UNI 
 9,106,673 SUARA 
 9,106,673 ETH 
+0,21 
 
-NEWS BOJO = sangbejo19.eth = perpanjangan domain 
+NEWS BINI = sangbejo19.eth = perpanjangan domain 
 6,304,834 UNI
 6,304,834 SUARA 
 6,304,834 ETH 
+0,21 
 
-NEWS BINI = sangbejo19.eth = perpanjangan domain 
+NEWS ISTRI = sangbejo19.eth = perpanjangan domain 
 349,612 UNI 
 349,612 SUARA 
 349,612 ETH 
-
+0,21 
   7.
   b .
 
