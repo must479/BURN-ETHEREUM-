@@ -18,7 +18,7 @@ VOTE #NO SEND #REPORT
 101835 SUARA TIDAK SAH = SUARA CERAI GLOBAL = CERAI TAHUN 2028 = WAIT 
 
 ###############
-WAIT = IJAB KOBUL = WAIT BUY suara = delegasi = #28 
+WAIT = IJAB KOBUL = WAIT BUY suara = delegasi = #28 sunat gratis ketua ais = bagian IJAB KOBUL #Z
 NEWS ISTRI = sangbejo19.eth = perpanjangan domain 
 9,106,673 UNI 
 9,106,673 SUARA 
