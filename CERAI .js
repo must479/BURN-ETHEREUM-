@@ -1,0 +1,34 @@
+USER CLAIM UNI 
+246,472 USER 
+
+TARGET CLAIM UNI 
+375,000 USER 
+
+375,000 USER 
+246,472 USER CLAIM = 
+_______-
+128,528 USER 
+
+VOTE #NO SEND #REPORT 
+279,8649 UNI no send sangbejo19.eth 
+
+279,8649 UNI 
+279,8649 SUARA TIDAK SAH = SUARA CERAI INDONESIA = CERAI TAHUN 2028 = WAIT 
+1.1835 UNI
+101835 SUARA TIDAK SAH = SUARA CERAI GLOBAL = CERAI TAHUN 2028 = WAIT 
+
+###############
+WAIT = IJAB KOBUL = WAIT BUY = delegasi = #28 
+NEWS ISTRI = sangbejo19.eth = perpanjangan domain 
+9,106,673 UNI 
+9,106,673 SUARA 
+
+NEWS BOJO = sangbejo19.eth = perpanjangan domain 
+6,304,834 UNI
+6,304,834 SUARA 
+
+NEWS BINI = sangbejo19.eth = perpanjangan domain 
+349,612 UNI 
+349,612 SUARA 
+###################
+
