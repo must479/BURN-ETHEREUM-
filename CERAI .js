@@ -37,7 +37,7 @@ NEWS ISTRI = sangbejo19.eth = perpanjangan domain
 349,612 ETH 
 0,21 
   7.
-  b .
+  bangunan belum jadi = ethan sadap = WAIT 
 
     
 ###################
